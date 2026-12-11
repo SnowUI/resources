@@ -1,6 +1,6 @@
 {
   "name": "@snowui-design-system/resources",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "SnowUI Design Resources - Unified Svelte icon and material components, processed SVG/bitmap assets, and icon metadata.",
   "license": "SEE LICENSE IN PACKAGE_LICENSE.md",
   "private": false,
